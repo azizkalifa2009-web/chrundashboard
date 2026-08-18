@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>LTT | ذكاء الاحتفاظ بالعملاء</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <div class="brand"><span class="brand-mark">L</span><span>LTT <small>INSIGHT</small></span></div>
+        <div class="workspace"><span class="pulse-dot"></span><span>لوحة الذكاء التجاري</span><i>⌄</i></div>
+        <nav aria-label="التنقل الرئيسي">
+          <a class="nav-item active" href="#overview"><span>▦</span>نظرة عامة</a>
+          <a class="nav-item" href="#risk"><span>◈</span>العملاء المعرضون للخطر <b>24</b></a>
+          <a class="nav-item" href="#analytics"><span>▥</span>التحليلات</a>
+          <a class="nav-item" href="#campaigns"><span>◌</span>حملات الاحتفاظ</a>
+          <a class="nav-item" href="#settings"><span>⚙</span>الإعدادات</a>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="help-card"><span>✦</span><div><strong>مساعد الذكاء</strong><p>هل تحتاج إلى تحليل أعمق؟</p></div></div>
+          <div class="user"><div class="avatar">مم</div><div><strong>محمد المنصوري</strong><small>مدير تجربة العميل</small></div><span>⌄</span></div>
+        </div>
+      </aside>
+
+      <main>
+        <header class="topbar">
+          <button class="menu-toggle" aria-label="القائمة">☰</button>
+          <div class="crumb">التحليلات <span>/</span> <strong>نظرة عامة</strong></div>
+          <div class="top-actions"><button class="icon-button">⌕</button><button class="icon-button notification">♧<em></em></button><span class="divider"></span><span class="date-today">آخر تحديث: اليوم، 10:32 ص</span></div>
+        </header>
+
+        <section class="page-heading" id="overview">
+          <div><p class="eyebrow">مركز ذكاء الاحتفاظ</p><h1>صباح الخير، محمد <span>👋</span></h1><p class="subtitle">هذه هي الصورة الشاملة لصحة قاعدة عملائك اليوم.</p></div>
+          <div class="heading-actions"><button class="secondary-button">⇩ تصدير التقرير</button><button class="primary-button">+ إنشاء حملة احتفاظ</button></div>
+        </section>
+
+        <section class="filters" aria-label="الفلاتر">
+          <button class="filter-button"><span>◷</span> آخر 30 يوماً <i>⌄</i></button>
+          <button class="filter-button">كل المناطق <i>⌄</i></button>
+          <button class="filter-button">كل الباقات <i>⌄</i></button>
+          <button class="filter-button">كل الشرائح <i>⌄</i></button>
+          <button class="filter-button risk-filter"><span class="dot orange"></span> مستوى الخطر <i>⌄</i></button>
+          <button class="filter-reset">إعادة تعيين</button>
+        </section>
+
+        <section class="metrics-grid">
+          <article class="metric-card"><div class="metric-icon customers">♙</div><div><p>إجمالي العملاء</p><h2>248,920</h2><span class="trend positive">↑ 4.8% <small>مقارنة بالشهر الماضي</small></span></div><div class="sparkline blue"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card"><div class="metric-icon churn">↗</div><div><p>معدل المغادرة الحالي</p><h2>4.2<small>%</small></h2><span class="trend positive">↓ 0.6% <small>تحسّن عن الشهر الماضي</small></span></div><div class="sparkline coral"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card attention"><div class="metric-icon risk">◈</div><div><p>عملاء معرضون للخطر</p><h2>12,648</h2><span class="trend negative">↑ 8.3% <small>عن الشهر الماضي</small></span></div><div class="sparkline orange"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card"><div class="metric-icon revenue">⌁</div><div><p>إيرادات مهددة</p><h2>3.8<small> م.د.ل</small></h2><span class="trend negative">↑ 12.1% <small>عن الشهر الماضي</small></span></div><div class="sparkline orange high"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+          <article class="metric-card"><div class="metric-icon retain">♡</div><div><p>نسبة الاحتفاظ</p><h2>95.8<small>%</small></h2><span class="trend positive">↑ 0.6% <small>تحسّن عن الشهر الماضي</small></span></div><div class="sparkline blue"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></article>
+        </section>
+
+        <section class="dashboard-grid">
+          <article class="panel churn-panel">
+            <div class="panel-head"><div><h3>اتجاه معدل المغادرة</h3><p>متابعة التغير الشهري خلال السنة الحالية</p></div><button class="chart-select">معدل المغادرة <i>⌄</i></button></div>
+            <div class="line-chart-wrap"><div class="chart-y"><span>6%</span><span>5%</span><span>4%</span><span>3%</span><span>2%</span><span>1%</span></div><svg class="line-chart" viewBox="0 0 760 230" preserveAspectRatio="none" aria-label="رسم معدل المغادرة"><defs><linearGradient id="fill" x1="0" x2="0" y1="0" y2="1"><stop offset="0%" stop-color="#2a7bea" stop-opacity=".24"/><stop offset="100%" stop-color="#2a7bea" stop-opacity="0"/></linearGradient></defs><g class="gridlines"><line x1="0" y1="18" x2="760" y2="18"/><line x1="0" y1="58" x2="760" y2="58"/><line x1="0" y1="98" x2="760" y2="98"/><line x1="0" y1="138" x2="760" y2="138"/><line x1="0" y1="178" x2="760" y2="178"/><line x1="0" y1="218" x2="760" y2="218"/></g><path class="area" d="M0 119 L69 108 L138 122 L207 90 L276 105 L345 80 L414 97 L483 73 L552 100 L621 61 L690 78 L760 44 L760 218 L0 218Z"/><path class="line" d="M0 119 L69 108 L138 122 L207 90 L276 105 L345 80 L414 97 L483 73 L552 100 L621 61 L690 78 L760 44"/><circle cx="760" cy="44" r="5"/><g class="tooltip"><rect x="657" y="0" width="98" height="31" rx="6"/><text x="706" y="20">4.2% يونيو</text></g></svg></div>
+            <div class="chart-x"><span>يناير</span><span>فبراير</span><span>مارس</span><span>أبريل</span><span>مايو</span><span>يونيو</span><span>يوليو</span><span>أغسطس</span><span>سبتمبر</span><span>أكتوبر</span><span>نوفمبر</span><span>ديسمبر</span></div>
+          </article>
+          <article class="panel distribution-panel">
+            <div class="panel-head"><div><h3>توزيع مخاطر المغادرة</h3><p>حسب التقييم التنبؤي</p></div><button class="more">•••</button></div>
+            <div class="donut-row"><div class="donut"><div><strong>248,920</strong><span>إجمالي العملاء</span></div></div><div class="legend"><p><i class="legend-dot low"></i><span>مخاطر منخفضة</span><b>68.4%</b></p><p><i class="legend-dot medium"></i><span>مخاطر متوسطة</span><b>26.5%</b></p><p><i class="legend-dot high"></i><span>مخاطر مرتفعة</span><b>5.1%</b></p></div></div>
+            <div class="risk-note"><span>✦</span><p><strong>12,648 عميلاً</strong> يحتاجون إلى تدخل سريع</p><button>عرض العملاء ←</button></div>
+          </article>
+        </section>
+
+        <section class="lower-grid" id="risk">
+          <article class="panel customers-panel"><div class="panel-head"><div><h3>عملاء بحاجة إلى انتباه فوري</h3><p>عملاء ذوو قيمة عالية مع احتمالية مغادرة مرتفعة</p></div><a href="#customers">عرض الكل ←</a></div>
+            <div class="customer-list">
+              <div class="customer-row"><div class="profile one">أ</div><div class="customer-info"><strong>أحمد الفرجاني</strong><span>#LT-49021 · باقة أعمال بريميوم</span></div><div class="customer-value"><span>قيمة العميل</span><strong>2,450 د.ل</strong></div><div class="risk-badge high-badge">مرتفع <b>92%</b></div><button class="row-action">اتخاذ إجراء</button></div>
+              <div class="customer-row"><div class="profile two">س</div><div class="customer-info"><strong>سارة سالم</strong><span>#LT-18736 · باقة إنترنت منزلي</span></div><div class="customer-value"><span>قيمة العميل</span><strong>1,980 د.ل</strong></div><div class="risk-badge high-badge">مرتفع <b>88%</b></div><button class="row-action">اتخاذ إجراء</button></div>
+              <div class="customer-row"><div class="profile three">خ</div><div class="customer-info"><strong>خالد الترهوني</strong><span>#LT-31458 · باقة أعمال بريميوم</span></div><div class="customer-value"><span>قيمة العميل</span><strong>1,720 د.ل</strong></div><div class="risk-badge medium-badge">متوسط <b>74%</b></div><button class="row-action">اتخاذ إجراء</button></div>
+            </div>
+          </article>
+          <article class="panel forecast-panel"><div class="panel-head"><div><h3>توقعات الثلاثة أشهر القادمة</h3><p>بناءً على نموذج الذكاء الاصطناعي</p></div><span class="ai-tag">✦ AI</span></div><div class="forecast-stats"><div><span>المغادرة المتوقعة</span><strong>14,320</strong><small>عميل</small></div><div><span>الإيرادات المهددة</span><strong>4.26</strong><small>م.د.ل</small></div></div><div class="forecast-bars"><div><label>يوليو <span>4,520</span></label><i><b style="width:73%"></b></i></div><div><label>أغسطس <span>4,810</span></label><i><b style="width:81%"></b></i></div><div><label>سبتمبر <span>4,990</span></label><i><b style="width:88%"></b></i></div></div><div class="forecast-footer">يمكن تقليل المخاطر بنسبة <strong>28%</strong> عبر التدخلات المقترحة <button>استكشف التوصيات ←</button></div></article>
+        </section>
+
+        <section class="analytics-strip" id="analytics"><div><p class="eyebrow">رؤى الذكاء الاصطناعي</p><h2>ما الذي يدفع العملاء للمغادرة؟</h2></div><div class="reason"><span class="reason-number">01</span><div><strong>ضعف الاستخدام</strong><p>37% من العملاء عاليي الخطر</p></div></div><div class="reason"><span class="reason-number">02</span><div><strong>ارتفاع الفاتورة</strong><p>24% من العملاء عاليي الخطر</p></div></div><div class="reason"><span class="reason-number">03</span><div><strong>شكاوى الخدمة</strong><p>18% من العملاء عاليي الخطر</p></div></div><button>عرض التحليل الكامل ←</button></section>
+      </main>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
